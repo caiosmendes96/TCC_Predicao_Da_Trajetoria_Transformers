@@ -1,0 +1,11 @@
+__pycache__/
+noise/
+dados/
+modelos/
+GPT/
+remoteApi.dll
+remoteApi.so
+remoteApi.dylib
+parametros_camera.json
+*.pt
+*.pkl
