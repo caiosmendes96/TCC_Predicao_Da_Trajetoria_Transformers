@@ -1,4 +1,4 @@
-# Predição da Trajetória de uma Bola em Movimento Utilizando Transformers e Imagens RGB
+# Predição da Trajetória de Objetos em Movimento Utilizando Transformers e Imagens RGB
 
 Código do Trabalho de Conclusão de Curso em Engenharia de Computação (UFBA). O trabalho reproduz e
 amplia, em simulação, o sistema de Lee, Oh e Moon (2024), *Catching Robot: Predicting the Trajectory
